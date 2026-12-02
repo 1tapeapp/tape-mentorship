@@ -1,0 +1,40 @@
+.pwaPage {
+  box-sizing: border-box;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: max(1.25rem, env(safe-area-inset-top)) max(1.25rem, env(safe-area-inset-right))
+    max(1.25rem, env(safe-area-inset-bottom)) max(1.25rem, env(safe-area-inset-left));
+  color: #f5f2ff;
+  background: radial-gradient(ellipse at 50% 0%, #201536, #07070b 65%);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.pwaCard {
+  box-sizing: border-box;
+  width: min(100%, 29rem);
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  border: 1px solid #3c3051;
+  border-radius: 1.5rem;
+  background: #161123;
+}
+
+.pwaIcon { display: block; border-radius: 1rem; }
+.pwaCard h1 { margin: 1rem 0 .5rem; font-size: clamp(1.6rem, 5vw, 2.1rem); line-height: 1.17; }
+.pwaCard p { margin: .75rem 0; color: #ddd4f0; }
+.pwaCard button { min-height: 44px; padding: .6rem 1rem; border-radius: .75rem; font: inherit; font-weight: 650; }
+.pwaPrimary { width: 100%; border: 0; background: #cfb8ff; color: #1a1031; }
+.pwaSecondary { border: 1px solid #776990; background: transparent; color: inherit; }
+.pwaInvite { margin-top: 1rem; padding-top: .25rem; border-top: 1px solid #3c3051; }
+.pwaInvite input {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: .75rem;
+  padding: .55rem .75rem;
+  border: 1px solid #776990;
+  border-radius: .75rem;
+  background: #0d0914;
+  color: inherit;
+  font: inherit;
+}
+.pwaCard :focus-visible { outline: 2px solid #cfb8ff; outline-offset: 4px; }
